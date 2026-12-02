@@ -38,7 +38,7 @@ module "global_accelerator" {
 
       endpoint_group = {
         endpoint_group_region          = "eu-west-1"
-        multiple_endpoint_group_region = "us-west-2"
+        multiple_endpoint_group_region = "ca-central-1"
         health_check_port              = 80
         health_check_protocol          = "HTTP"
         health_check_path              = "/"
