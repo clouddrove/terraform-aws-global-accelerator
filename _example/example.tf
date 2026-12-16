@@ -2,7 +2,7 @@
 ## Provider block added, Use the Amazon Web Services (AWS) provider to interact with the many resources supported by AWS.
 ####----------------------------------------------------------------------------------
 provider "aws" {
-  region = "us-west-2"
+  region = "ca-central-1"
 }
 
 ####----------------------------------------------------------------------------------
@@ -38,7 +38,7 @@ module "global_accelerator" {
 
       endpoint_group = {
         endpoint_group_region          = "eu-west-1"
-        multiple_endpoint_group_region = "us-west-2"
+        multiple_endpoint_group_region = "ca-central-1"
         health_check_port              = 80
         health_check_protocol          = "HTTP"
         health_check_path              = "/"
